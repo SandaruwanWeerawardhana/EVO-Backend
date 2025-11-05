@@ -12,3 +12,4 @@ public class UserReport {
 
     // UserReport is accessible through user.
 }
+
